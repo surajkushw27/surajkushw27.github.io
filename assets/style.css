@@ -196,8 +196,9 @@ section { padding: 88px 0; }
   .p-top img.icon { width: 88px; height: 88px; border-radius: 21px; }
 }
 .shots-strip {
-  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 24px 20px;
-  margin: 0 auto; max-width: var(--wrap); scrollbar-width: thin;
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
+  padding: 0 0 20px; padding-inline: max(24px, calc((100% - var(--wrap)) / 2 + 24px));
+  scroll-padding-inline: max(24px, calc((100% - var(--wrap)) / 2 + 24px));
 }
 .shots-strip img {
   height: 460px; width: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; flex: none;
@@ -297,3 +298,4 @@ section { padding: 88px 0; }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+.logo-img { width: 34px; height: 34px; border-radius: 8px; flex: none; }
